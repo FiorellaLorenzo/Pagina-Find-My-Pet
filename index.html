@@ -1,11 +1,242 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html> 
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Find my pet</title>
+  <meta charset="UTF-8">
+  <title>Find My Pet</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico.png">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fefaf6;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 30px;
+      background-color: #ffecd2;
+    }
+    header h1 {
+      color: #d35400;
+      margin-bottom: 10px;
+    }
+    header img {
+      max-width: 500px;
+      width: 100%;
+      border-radius: 12px;
+      margin-top: 15px;
+    }
+
+    /* Navegación */
+    nav {
+      display: flex;                
+      justify-content: center;      
+      gap: 10px;                    
+      flex-wrap: nowrap;            
+      margin: 20px auto;
+      padding: 10px;
+      border: 2px solid #d35400;
+      border-radius: 10px;
+      max-width: 1000px;            
+      background-color: #fffaf2;
+      overflow-x: auto;             
+    }
+    nav > a { /* Selector de hijos */
+      flex: 1;                      
+      text-align: center;
+      padding: 10px 15px;
+      border: 1px solid #d35400;
+      border-radius: 6px;
+      text-decoration: none;
+      color: #2980b9;
+      font-weight: bold;
+      background-color: #fff;
+      transition: 0.3s;
+      white-space: nowrap;          
+    }
+    nav > a:hover {
+      background-color: #d35400;
+      color: #fff;
+    }
+
+    /* Pseudo-clases de enlace */
+    a:link {
+      color: #2980b9;
+    }
+    a:visited {
+      color: #8e44ad;
+    }
+    a:hover {
+      color: #d35400;
+    }
+    a:active {
+      color: #c0392b;
+    }
+
+    .botones {
+      text-align: center;
+      margin: 30px 0;
+    }
+    .botones a {
+      display: inline-block;
+      padding: 12px 20px;
+      margin: 10px;
+      background-color: #e67e22;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    .botones a:hover {
+      background-color: #d35400;
+    }
+
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    section h2 {
+      color: #2c3e50;
+    }
+
+    .titulo-franja {
+      background-color: #ffecd2;  
+      color: #d35400;             
+      padding: 15px 0;
+      margin: 40px 0 20px 0;
+      text-align: center;
+      font-size: 1.6em;
+      width: 100%;                
+    }
+
+    /* GIF centrado */
+    .gif-container {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+
+    /* Selector de atributo para botones especiales */
+    a[data-boton="true"] {
+      background-color: #27ae60;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    a[data-boton="true"]:hover {
+      background-color: #2ecc71;
+      color: #fff;
+    }
+    a[data-boton="true"]:active {
+      background-color: #1e8449; /* más oscuro */
+      color: #fff;
+      transform: scale(0.97);    /* efecto presionado */
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      background: #ffecd2;
+    }
+    footer p {
+      font-style: italic;
+    }
+  </style>
 </head>
 <body>
-    Hola!
+
+  <header>
+    <h1>🐾Find My Pet🐾​</h1>
+    <h1>Plataforma de búsqueda y adopción de animales</h1>
+    <img src='https://i.postimg.cc/nsvyWG4F/que-esperar-en-un-evento-de-adopcion-de-mascotas.jpg' border='0' alt='que-esperar-en-un-evento-de-adopcion-de-mascotas'/>
+  </header>
+
+  <!-- Navegación -->
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="adopciones.html">Adopciones</a>
+    <a href="perdidos.html">Perdidos/Encontrados</a>
+    <a href="historias.html">Historias destacadas</a>
+    <a href="ayuda.html">Cómo ayudar</a>
+    <a href="quienes-somos.html">Quiénes somos</a>
+  </nav>
+
+  <div class="botones">
+    <a href="perdidos.html">🔎 Búsqueda de animales</a>
+    <a href="adopciones.html">🐶🐱 Ver adopciones</a>
+  </div>
+
+  <h2 class="titulo-franja">La adopción es un acto de amor y responsabilidad</h2>
+  <section>
+    <p>
+      Es asumir el compromiso de mantenerlo, alimentarlo, cuidarlo, respetarlo, 
+      darle cariño y velar por su salud. 
+    </p>
+  </section>
+
+  <h2 class="titulo-franja">Misión</h2>
+  <section>
+    <p>
+      <b>En Find My Pet creemos que cada animal merece un hogar lleno de amor, cuidado y respeto.</b>
+    </p>
+    <p>Este proyecto nace como parte de mi recorrido académico, pero sobre todo, de una pasión personal: el amor profundo por los animales y la convicción de que todos podemos hacer algo para mejorar sus vidas.</p>
+
+    <!-- GIF centrado -->
+    <div class="gif-container">
+      <iframe src="https://giphy.com/embed/Ais4E3gtQWYA8" width="480" height="394" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>
+    </div>
+  </section>
+
+  <h2 class="titulo-franja">¿Querés conocer a tu próximo mejor amigo?</h2>
+  <section>
+    <p>Perros y gatos que buscan amor y un hogar te están esperando. </p>
+¡Descubrí a tu nuevo compañerito!</p>
+    <p><a href="adopciones.html" data-boton="true">Quiero adoptar 🐾</a></p>
+  </section>
+
+  <h2 class="titulo-franja">¿Perdiste a tu mascota?</h2>
+  <section>
+    <p>Si perdiste o encontraste un perro o un gato, podés publicar el aviso acá.</p>
+    <p>La comunidad te ayudará a reencontrarte con tu mejor amigo o a darle hogar a quien lo necesita.</p>   
+    <p><a href="perdidos.html" data-boton="true">Sí, lo estoy buscando</a></p>
+  </section>
+
+  <h2 class="titulo-franja">Ayudemos</h2>
+  <section>
+    <p>Si querés contribuir aportando tu granito de arena, podés hacer una donación.</p>
+    <p>Recibimos comida para animales, insumos, medicamentos, dinero y todo lo que creas que pueda ayudarnos a cumplir con nuestra labor.</p>
+    <p><a href="ayuda.html" data-boton="true">💌 Quiero sumar mi granito de arena</a></p>
+  </section>
+
+  <h2 class="titulo-franja">Contacto</h2>
+  <section>
+    <p>Dejanos tu consulta y te responderemos a la brevedad.</p>
+    <form>
+      <label for="nombre">Nombre:</label><br>
+      <input type="text" id="nombre" name="nombre"><br><br>
+
+      <label for="email">Correo:</label><br>
+      <input type="email" id="email" name="email"><br><br>
+
+      <label for="mensaje">Mensaje:</label><br>
+      <textarea id="mensaje" name="mensaje"></textarea><br><br>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>"Salvar un animal no cambiará el mundo, pero sí cambiará el mundo de ese animal."</p>
+    <p>Nuestro mayor sueño es que todos los animalitos que se encuentran buscando un hogar y una familia, lo encuentren.</p>
+  </footer>
+
 </body>
 </html>
+
